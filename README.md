@@ -1,6 +1,8 @@
-# Centro de Recursos Tecnológicos
+![Centro de Recursos Tecnológicos](Recursos/banner.png)
 
-Colección organizada de guías, herramientas y recursos para mantenimiento, reparación, activación y soporte informático.
+Este repositorio reúne [herramientas](Herramientas/), [guías](Guia/) y [recursos técnicos](Recursos/) para diagnosticar fallas, realizar mantenimiento y reparar computadoras y dispositivos móviles.
+
+Su objetivo es facilitar el trabajo de soporte técnico. El [catálogo por categorías](https://github.com/JeremiAlex04/Centro-de-Recursos-Tecnol-gicos/tree/prueba/catalog/) permite encontrar utilidades para tareas como recuperar datos, instalar controladores o resolver problemas de red.
 
 ---
 
