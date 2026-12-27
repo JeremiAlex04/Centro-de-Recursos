@@ -1,5 +1,9 @@
 ![Centro de Recursos Tecnológicos](Recursos/banner.png)
 
-El Centro de Recursos Tecnológicos reúne guías, enlaces e instaladores para quienes brindan soporte técnico a computadoras y dispositivos Android. Su objetivo es facilitar el diagnóstico y el mantenimiento de los equipos, desde la selección de una utilidad hasta la consulta de sus requisitos e instrucciones de uso.
+El Centro de Recursos Tecnológicos reúne guías, utilidades e instaladores para diagnosticar fallas, mantener equipos y recuperar datos. Elige el dispositivo para consultar los requisitos y las instrucciones de cada herramienta.
 
-En [Herramientas](Herramientas/) encontrarás guías para instalar y desinstalar programas, actualizar controladores y administrar aplicaciones en Android. En [Recursos](Recursos/) puedes consultar enlaces a controladores de impresoras y versiones anteriores de SQL Server, además del instalador de VMware Workstation para crear máquinas virtuales.
+- **[PC](Herramientas/PC/)** · Diagnóstico, mantenimiento de Windows, recuperación, instaladores y controladores.
+- **[Celulares](Herramientas/Celulares/)** · Administración de aplicaciones en Android y exportación de contactos desde Android o respaldos locales de iOS.
+- **[Impresoras](Herramientas/Impresoras/)** · Controladores y solución de problemas de la cola de impresión.
+
+En [Recursos](Recursos/) encontrarás enlaces a controladores de impresoras, versiones anteriores de SQL Server y el instalador de VMware Workstation.

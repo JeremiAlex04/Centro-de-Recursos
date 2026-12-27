@@ -1,6 +1,23 @@
 branch_structure.json
 temp_auto_push.bat
 temp_interactive_push.bat
-.gitignore
+
+# Editor / entorno
+.vscode/
+Herramientas/Celulares/Recuperar-Contactos/exports/
+Herramientas/PC/Mantenimiento/Primeros-Auxilios-PC/reports/
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.spec
+.venv/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+.tmp/
 config.bat
-node_modules
+node_modules/
+
+**/exports/
+**/reports/

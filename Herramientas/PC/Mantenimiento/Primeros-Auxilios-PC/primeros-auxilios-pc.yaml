@@ -1,0 +1,27 @@
+id: primeros-auxilios-pc
+name: Primeros Auxilios para PC Windows (Lenta / Con Errores)
+category: sistema
+summary: Herramienta de terminal en Python que crea punto de restauración, revisa salud de discos, limpia temporales seguros, ejecuta DISM + SFC y guarda informe .txt en Descargas.
+context: >-
+  Pensada para la primera atención de una PC o laptop Windows lenta, con cierres inesperados
+  o archivos del sistema dañados. Automatiza los pasos seguros en un solo flujo sin dependencias externas.
+purpose:
+  - Crear punto de restauración antes de intervenir el equipo.
+  - Revisar ficha técnica, espacio libre y salud S.M.A.R.T. de discos.
+  - Limpiar temporales seguros y reparar Windows con DISM + SFC.
+  - Guardar un informe completo .txt en Descargas/Downloads.
+tags: [primeros-auxilios, diagnostico, limpieza, dism, sfc, smart, windows, python]
+symptoms: ["pc lenta", "errores de windows", "reparar sistema windows", "limpiar temporales"]
+risk: low
+requires_admin: true
+requires_internet: false
+license: open-source (local)
+source:
+  type: local
+  path: Herramientas/PC/Mantenimiento/Primeros-Auxilios-PC/main.py
+steps:
+  - Ejecutar 'Herramientas/PC/Mantenimiento/Primeros-Auxilios-PC/Iniciar.bat' (solicita permisos de Administrador automáticamente).
+  - Elegir [1] START para la rutina completa o seleccionar un módulo individual.
+  - Revisar el informe .txt generado en la carpeta Descargas/Downloads.
+warnings:
+  - DISM y SFC pueden tardar varios minutos según la velocidad del disco; no cerrar la terminal hasta finalizar.
